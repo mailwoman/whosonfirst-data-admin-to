@@ -9,7 +9,20 @@
     "geom:bbox":"-175.25518,-21.1341,-175.25518,-21.1341",
     "geom:latitude":-21.1341,
     "geom:longitude":-175.25518,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"12",
+    "gn:asciiname":"Sia'atoutai",
+    "gn:country_code":"TO",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13527024,
+    "gn:latitude":-21.1341,
+    "gn:longitude":-175.25518,
+    "gn:modification_date":"2025-10-02",
+    "gn:name":"Sia'atoutai",
     "gn:population":617,
+    "gn:timezone":"Pacific/Tongatapu",
     "iso:country":"TO",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85679003 (Tongatapu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13527024: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13527024"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895059749,
-    "wof:lastmodified":1795735269,
+    "wof:lastmodified":1795933193,
     "wof:name":"Sia'atoutai",
     "wof:parent_id":85679003,
     "wof:placetype":"locality",

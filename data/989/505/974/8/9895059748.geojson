@@ -9,6 +9,19 @@
     "geom:bbox":"-175.27143,-21.165,-175.27143,-21.165",
     "geom:latitude":-21.165,
     "geom:longitude":-175.27143,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"13",
+    "gn:asciiname":"Liahona",
+    "gn:country_code":"TO",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":4032529,
+    "gn:latitude":-21.165,
+    "gn:longitude":-175.27143,
+    "gn:modification_date":"2020-06-12",
+    "gn:name":"Liahona",
+    "gn:timezone":"Pacific/Tongatapu",
     "iso:country":"TO",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85679003 (Tongatapu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 4032529: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/4032529"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895059748,
-    "wof:lastmodified":1795735269,
+    "wof:lastmodified":1795933193,
     "wof:name":"Liahona",
     "wof:parent_id":85679003,
     "wof:placetype":"locality",
